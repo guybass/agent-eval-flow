@@ -80,6 +80,13 @@ shows how to change a suite and regrade without executing the agent again.
 
 ## How it fits together
 
+To run an evaluation from a coding agent, copy the checkout's
+[`skills/agent-eval-flow`](skills/agent-eval-flow/SKILL.md) directory into
+your agent's skills directory. For example, ask: “Use `$agent-eval-flow` to
+evaluate this session against the user's request and show the evidence for
+each finding.” The skill also covers running a dataset in the deployed harness
+and building a fresh completion task from a finished artifact.
+
 ![AEF workflow: define a study, capture native runs or import retained evidence, evaluate, and inspect or compare saved results](https://raw.githubusercontent.com/guybass/agent-eval-flow/main/examples/assets/evaluation-workflow.svg)
 
 An evaluation starts with a **study**: tasks, candidates, checks, and execution

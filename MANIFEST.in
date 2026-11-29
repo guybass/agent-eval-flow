@@ -5,6 +5,7 @@ prune docs
 graft tests
 graft examples
 graft scripts
+recursive-include skills/agent-eval-flow *.md *.py *.yaml
 global-exclude *.pyc *.pyo
 global-exclude __pycache__
 global-exclude .env .env.* .pypirc .netrc _netrc *.pem *.key id_rsa id_ed25519

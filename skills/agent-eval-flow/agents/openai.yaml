@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Eval Flow"
+  short_description: "Evaluate agent sessions, datasets, and reconstructions"
+  default_prompt: "השתמש ב־$agent-eval-flow כדי לבדוק את המשימה, הדאטהסט או הסשן בפרויקט שלי, להריץ את ההערכה המתאימה ולהראות את הראיות."
