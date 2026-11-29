@@ -99,6 +99,7 @@ independently of an agent execution.
 | Inspect a retained run and learn the API | [Offline tutorial](https://github.com/guybass/agent-eval-flow/blob/main/TUTORIAL.md) |
 | Check instruction files against a requirement | [Configuration assessment](https://github.com/guybass/agent-eval-flow/blob/main/examples/assessment_review.py) |
 | Diagnose tool selection, arguments, order, and repeated calls | [Toolscore integration](https://github.com/guybass/agent-eval-flow/blob/main/examples/TOOLSCORE.md) |
+| Trace a node change through branches and joins on a fixed input | [Graph replay example](examples/graph_replay.md) |
 | Configure a local OpenKritt workflow | [Workflow guide](https://github.com/guybass/agent-eval-flow/blob/main/examples/workflows/README.md) |
 | Capture and inspect a native agent run | [OpenKritt local integration](https://github.com/guybass/agent-eval-flow/blob/main/examples/integrations/README.openkritt-local.md) |
 | Browse worked examples and their limits | [Report gallery](https://github.com/guybass/agent-eval-flow/blob/main/examples/reports/README.md) |
